@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔥 Rock-Paper-Scissors + Fire
+#  Rock-Paper-Scissors + Fire
 
 ### An upgraded Java Swing game
 
