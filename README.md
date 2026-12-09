@@ -12,17 +12,17 @@
 
 </div>
 
-## ✨ Features
+##  Features
 
 - 🪨 Rock, 📄 Paper, ✂️ Scissors, and 🔥 Fire choices
-- 💻 Random computer-generated moves
-- 💬 Interactive `JOptionPane` dialogs
-- 📈 Round-by-round score tracking
-- 🔁 Replay option after every round
-- 🏆 Final winner announcement
-- ✅ Input validation for unsupported choices
+-  Random computer-generated moves
+-  Interactive `JOptionPane` dialogs
+-  Round-by-round score tracking
+-  Replay option after every round
+-  Final winner announcement
+-  Input validation for unsupported choices
 
-## 🎮 Game Rules
+##  Game Rules
 
 | Choice | Beats |
 |:------:|:------|
@@ -33,14 +33,14 @@
 
 Matching choices result in a tie.
 
-## 🧰 Built with
+##  Built with
 
 - **Java** for game logic
 - **Java Swing** and `JOptionPane` for the graphical interface
 - **NetBeans** as the recommended IDE
 - Random move generation using `Math.random()`
 
-## 🚀 Getting started
+##  Getting started
 
 ### Prerequisites
 
@@ -66,7 +66,7 @@ javac src/main/java/com/jv/rockpaperscissors/RockPaperScissors.java
 java -cp src/main/java com.jv.rockpaperscissors.RockPaperScissors
 ```
 
-## 🕹️ How to Play
+##  How to Play
 
 1. Enter **Rock**, **Paper**, **Scissors**, or **Fire**.
 2. The computer randomly chooses one of the four moves.
@@ -74,14 +74,14 @@ java -cp src/main/java com.jv.rockpaperscissors.RockPaperScissors
 4. Choose whether to play another round or finish the game.
 5. View the final scores and overall winner.
 
-## 📁 Project structure
+##  Project structure
 
 ```text
 src/main/java/com/jv/rockpaperscissors/
 └── RockPaperScissors.java    Main game logic and Swing dialogs
 ```
 
-## 🎓 Learning purpose
+##  Learning purpose
 
 This project was created to practice Java fundamentals, including:
 
@@ -92,7 +92,7 @@ This project was created to practice Java fundamentals, including:
 - User input handling
 - Simple Swing dialog interfaces
 
-## 💡 Future improvements
+##  Future improvements
 
 - Player-versus-player mode
 - Sound effects and animations
@@ -100,6 +100,6 @@ This project was created to practice Java fundamentals, including:
 - Persistent game statistics
 - Improved score and round displays
 
-## 👤 Author
+##  Author
 
 **Jose Victor Siong**
