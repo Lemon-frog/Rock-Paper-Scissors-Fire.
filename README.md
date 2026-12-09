@@ -1,91 +1,105 @@
-# Rock-Paper-Scissors+Fire
+<div align="center">
 
-A fun, interactive **Java-based GUI game** that expands the classic Rock-Paper-Scissors with an extra element — **Fire**! Built using **Java Swing (JOptionPane)** for user interaction.
+# 🔥 Rock-Paper-Scissors + Fire
 
----
+### An upgraded Java Swing game
 
-## Game Overview
+**Rock-Paper-Scissors + Fire** is a fun, interactive Java desktop game that expands the classic Rock-Paper-Scissors rules with a fourth choice: **Fire**.
 
-Rock-Paper-Scissors+Fire is a small Java project where the player competes against the computer in an upgraded version of the traditional game. The player can choose **Rock**, **Paper**, **Scissors**, or **Fire**, with each choice following specific rules.
+![Java](https://img.shields.io/badge/Java-Swing-orange?logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Language-Java-red?logo=openjdk&logoColor=white)
+![IDE](https://img.shields.io/badge/IDE-NetBeans-1B6AC6)
 
----
+</div>
 
-## Features
+## ✨ Features
 
--  Computer-generated random choices  
--  Interactive pop-up dialogs using `JOptionPane`  
--  New gameplay element: Fire  
--  Real-time score tracking  
--  Replay option after every round  
--  Final score summary with the overall winner  
+- 🪨 Rock, 📄 Paper, ✂️ Scissors, and 🔥 Fire choices
+- 💻 Random computer-generated moves
+- 💬 Interactive `JOptionPane` dialogs
+- 📈 Round-by-round score tracking
+- 🔁 Replay option after every round
+- 🏆 Final winner announcement
+- ✅ Input validation for unsupported choices
 
----
+## 🎮 Game Rules
 
-## Game Rules
+| Choice | Beats |
+|:------:|:------|
+| **Rock** 🪨 | Scissors ✂️ and Fire 🔥 |
+| **Paper** 📄 | Rock 🪨 |
+| **Scissors** ✂️ | Paper 📄 |
+| **Fire** 🔥 | Paper 📄 and Scissors ✂️ |
 
-| Player Choice | Beats |
-|--------------|-------|
-| **Rock** | Scissors, Fire |
-| **Paper** | Rock |
-| **Scissors** | Paper |
-| **Fire** | Paper, Scissors |
+Matching choices result in a tie.
 
----
+## 🧰 Built with
 
-## How to Play
+- **Java** for game logic
+- **Java Swing** and `JOptionPane` for the graphical interface
+- **NetBeans** as the recommended IDE
+- Random move generation using `Math.random()`
 
-1. Run the program  
-2. Enter your move when prompted (`Rock`, `Paper`, `Scissors`, or `Fire`)  
-3. The computer randomly selects its move  
-4. The result and scores are displayed after each round  
-5. Choose to play again or exit  
-6. Final results are shown when the game ends  
+## 🚀 Getting started
 
----
+### Prerequisites
 
-## Tech Stack
+- Java Development Kit (JDK) 8 or newer
+- A Java IDE such as NetBeans, IntelliJ IDEA, or Eclipse
 
-- **Language:** Java  
-- **GUI Framework:** Swing (`JOptionPane`)  
-- **IDE:** NetBeans (recommended)  
-- **Package:** `com.jv.rockpaperscissors`
+### Run the project
 
----
+1. Clone or download the repository:
 
-## How to Run
+```bash
+git clone https://github.com/Lemon-frog/Rock-Paper-Scissors-Fire..git
+cd Rock-Paper-Scissors-Fire.
+```
 
-1. Clone or download this repository  
-2. Open the project in your Java IDE (NetBeans, IntelliJ IDEA, or Eclipse)  
-3. Ensure Java SDK (Java 8 or higher) is installed  
-4. Run:
-5. Enjoy the game!
+2. Open the project in your Java IDE.
+3. Run `RockPaperScissors.java`.
 
----
+Alternatively, compile and run it from the terminal:
 
-## Learning Purpose
+```bash
+javac src/main/java/com/jv/rockpaperscissors/RockPaperScissors.java
+java -cp src/main/java com.jv.rockpaperscissors.RockPaperScissors
+```
 
-This project was developed as part of my **second-year IT studies** to practice Java fundamentals and GUI interaction.  
-It demonstrates:
+## 🕹️ How to Play
 
-- Conditional logic  
-- Loops  
-- Random number generation  
-- User input handling  
-- Simple GUI dialogs with Swing  
+1. Enter **Rock**, **Paper**, **Scissors**, or **Fire**.
+2. The computer randomly chooses one of the four moves.
+3. Review the round result and updated score.
+4. Choose whether to play another round or finish the game.
+5. View the final scores and overall winner.
 
----
+## 📁 Project structure
 
-## Author
+```text
+src/main/java/com/jv/rockpaperscissors/
+└── RockPaperScissors.java    Main game logic and Swing dialogs
+```
 
-**Jose Victor Siong**  
-Package: `com.jv.rockpaperscissors`  
-_"Thanks for playing, playa!"_
+## 🎓 Learning purpose
 
----
+This project was created to practice Java fundamentals, including:
 
-## Future Improvements
+- Conditional statements
+- Loops
+- Random number generation
+- Score tracking
+- User input handling
+- Simple Swing dialog interfaces
 
-- Player vs Player mode  
-- Sound effects and animations  
-- Improved UI using JavaFX  
-- Game statistics tracking across sessions  
+## 💡 Future improvements
+
+- Player-versus-player mode
+- Sound effects and animations
+- A modern JavaFX interface
+- Persistent game statistics
+- Improved score and round displays
+
+## 👤 Author
+
+**Jose Victor Siong**
